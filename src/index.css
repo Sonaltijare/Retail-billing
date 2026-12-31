@@ -1,0 +1,55 @@
+:root {
+  --bs-primary: #0f4c5c;
+  --bs-primary-rgb: 15, 76, 92;
+  --accent: #e09f3e;
+}
+body {
+  background: #f2f5f7;
+  color: #1c2b33;
+}
+.btn-primary {
+  --bs-btn-bg: #0f4c5c;
+  --bs-btn-border-color: #0f4c5c;
+  --bs-btn-hover-bg: #0a3a46;
+  --bs-btn-hover-border-color: #0a3a46;
+  --bs-btn-active-bg: #0a3a46;
+}
+.btn-outline-primary {
+  --bs-btn-color: #0f4c5c;
+  --bs-btn-border-color: #0f4c5c;
+  --bs-btn-hover-bg: #0f4c5c;
+  --bs-btn-hover-border-color: #0f4c5c;
+}
+.navbar-brand span {
+  color: var(--accent);
+}
+.stat {
+  border-left: 5px solid var(--accent);
+}
+.product-list {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+.receipt {
+  max-width: 420px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 24px;
+  font-family: "Courier New", monospace;
+  border: 1px dashed #8a9aa2;
+}
+.receipt hr {
+  border-top: 1px dashed #333;
+  opacity: 1;
+}
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+  .receipt {
+    border: none;
+  }
+}
